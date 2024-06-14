@@ -2,7 +2,7 @@ In summary sftpPut is a utility which is designed to run as a service and it's p
 
 See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
 
-``xml
+````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <config>
     
@@ -41,4 +41,4 @@ See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
     </sftpSend2>
 
 </config>
-``
+````
