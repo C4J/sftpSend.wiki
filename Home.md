@@ -90,8 +90,6 @@ SFTP Send
         <property name="mail.debug" value="true"/>
     </configuration>
 
-    <!-- Distribution Lists are referred to within message mapping Config.xml -->
-
     <distributionList id="Monitor" enabled="Y" maxFrequencyMins="0">
         <toAddressList>example@email.com</toAddressList>
     </distributionList>
