@@ -9,9 +9,6 @@ See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
 ````text
 SFTP Send
 ├── Images
-│   └── icons
-│       └── SFTP_Send_Icons
-│           └── MyIcon.iconset
 ├── lib
 │   ├── app
 │   ├── license
