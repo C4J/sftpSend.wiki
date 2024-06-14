@@ -2,7 +2,33 @@ In summary sftpPut is a utility which is designed to run as a service and it's p
 
 See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
 
+
 # Configuration
+
+**Folder Structure**
+````text
+SFTP Send
+├── Images
+│   └── icons
+│       └── SFTP_Send_Icons
+│           └── MyIcon.iconset
+├── lib
+│   ├── app
+│   ├── license
+│   └── mail
+├── logs
+├── send
+│   └── demo
+├── ssh
+└── xml
+    └── config
+
+````
+
+
+
+<br>
+
 **config.xml**
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
