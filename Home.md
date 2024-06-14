@@ -2,6 +2,8 @@ In summary sftpPut is a utility which is designed to run as a service and it's p
 
 See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
 
+# Configuration
+**config.xml**
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <config>
@@ -42,3 +44,34 @@ See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
 
 </config>
 ````
+
+
+
+**email.xml**
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<emailSettings>    
+    
+    <configuration>
+        <property name="mail.smtp.auth" value="true"/>
+        <property name="mail.smtp.starttls.enable" value="true"/>
+        <property name="mail.smtp.host" value="smtp.live.com"/>
+        <property name="mail.smtp.socketFactory.port" value="25"/>
+        <property name="mail.smtp.user" value="email@outlook.com"/>
+        <property name="mail.smtp.password" value="password"/>
+        <property name="mail.smtp.socketFactory.class" value="javax.net.ssl.SSLSocketFactory"/>
+        <property name="mail.smtp.auth" value="true"/>
+        <property name="mail.smtp.port" value="25"/>
+        <property name="mail.smtp.from" value="email@outlook.com"/>
+        <property name="mail.debug" value="true"/>
+    </configuration>
+
+    <!-- Distribution Lists are referred to within message mapping Config.xml -->
+
+    <distributionList id="Monitor" enabled="Y" maxFrequencyMins="0">
+        <toAddressList>example@email.com</toAddressList>
+    </distributionList>
+
+</emailSettings>
+````
+
