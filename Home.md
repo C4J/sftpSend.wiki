@@ -2,6 +2,24 @@ In summary sftpPut is a utility which is designed to run as a service and it's p
 
 See the partner program called [sftpGet](https://github.com/C4J/sftpGet/wiki)
 
+# Installation
+Download the installer for your operating system from [Releases](https://github.com/C4J/sftpSend/releases).
+Note that the installer for Windows and MacOS contains a private bundled Jave runtime. However the Linux version requires you to have a Java 17 runtime installed on your distro.
+
+I recommend that you don't install into Program Files folder on windows as this will encounter problems with read-only folder permissions.
+
+Once installed you need to configure the application using the two xml config files shown below.
+
+The program can be run from the command line in a terminal window, or configured as a service for unattended operation.
+
+If you want to setup the program to run as a service you need to open a command prompt with Admininstrator permissions, change into the folder where you installed the application and then run the command line as shown below.
+
+````text
+sftpSend_Service /install sftp_Send
+````
+
+You will then need to open up the services control panel within windows and change the account which the program uses to run. By default it will be "System" but you will probably need to create a windows account which has permissions to access the folder that you want to monitor for files.
+
 
 # Configuration
 
