@@ -115,3 +115,33 @@ SFTP Send
 </emailSettings>
 ````
 
+# Encrypted settings
+
+You can encrypt the settings held in the xml files above using a utility included.
+
+Lets say you want to encrypt the password used for SFTP.
+
+Open a command prompt and type the following 
+
+````EncryptData````
+
+The program will load and prompt you for the string that you want to encrypt.
+
+````Password Utility````
+````Input data to encrypt :mysensitivepassword````
+
+The program will respond
+
+````Encrypted password saved to password.txt````
+
+You can then edit/view the contents of the password.txt file and amend the settings in the xml as follows
+
+````xml
+<value id="password" encrypted="no">mysensitivepassword</value>
+````
+
+````xml
+<value id="password" encrypted="yes">ElxoCavGZP+i11w3+UhVqqggiJDPPAzxd7s+X2ZddxA=</value>
+````
+
+
