@@ -144,4 +144,6 @@ You can then edit/view the contents of the password.txt file and amend the setti
 <value id="password" encrypted="yes">ElxoCavGZP+i11w3+UhVqqggiJDPPAzxd7s+X2ZddxA=</value>
 ````
 
+IMPORTANT - you need to amend the encrypted="no" setting and change it to encrypted="yes" so that the application knows.
+
 
